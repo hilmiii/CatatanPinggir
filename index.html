@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mencari Ardan Pratama — Laporan Kasus & Penggalangan Dana</title>
+  <meta name="description" content="Laporan kasus hilangnya Ardan Pratama (10) disertai tautan game yang ditemukan di hard drive miliknya dan penggalangan dana untuk keluarga." />
+  <meta property="og:title" content="Mencari Ardan Pratama — Laporan Kasus & Penggalangan Dana" />
+  <meta property="og:description" content="Kasus orang hilang: Ardan Pratama (10). Tautan game yang diduga buatannya dan donasi untuk keluarga." />
+  <meta property="og:type" content="article" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🔍</text></svg>">
+  <style>
+    :root{
+      --bg:#fafafa; --card:#ffffff; --ink:#1f2937; --muted:#6b7280; --line:#e5e7eb;
+      --brand:#111827; --accent:#0ea5e9; --accent-ink:#0c4a6e; --success:#10b981; --warn:#ef4444;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; padding:0; font-family:System-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,Apple Color Emoji,Segoe UI Emoji; color:var(--ink); background:var(--bg);}
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{position:sticky; top:0; backdrop-filter:saturate(1.6) blur(8px); background:rgba(255,255,255,0.8); border-bottom:1px solid var(--line); z-index:20}
+    .wrap{max-width:960px; margin:0 auto; padding:0 16px}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:56px}
+    .brand{font-weight:800; letter-spacing:0.2px}
+    .hero{padding:32px 0 8px}
+    .title{font-size:clamp(1.6rem,3.5vw,2.4rem); line-height:1.2; margin:8px 0}
+    .meta{display:flex; gap:12px; flex-wrap:wrap; color:var(--muted); font-size:14px}
+    .content{display:grid; grid-template-columns: 1fr; gap:16px; margin-top:16px}
+    @media (min-width: 900px){
+      .content{grid-template-columns: 2fr 1fr}
+    }
+    .card{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; box-shadow:0 1px 1px rgba(0,0,0,0.03)}
+    figure{margin:0;}
+    figcaption{color:var(--muted); font-size:12px; margin-top:6px}
+    .byline{display:flex; align-items:center; gap:10px}
+    .avatar{width:36px; height:36px; border-radius:50%; background:linear-gradient(45deg,#bae6fd,#e0f2fe)}
+    .divider{height:1px; background:var(--line); margin:12px 0}
+    .btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 14px; border-radius:10px; border:1px solid var(--line); background:#fff; cursor:pointer; font-weight:600}
+    .btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+    .btn.ghost{background:#fff}
+    .btn:disabled{opacity:.5; cursor:not-allowed}
+    .muted{color:var(--muted)}
+    .tag{display:inline-block; border:1px solid var(--line); padding:2px 8px; border-radius:999px; font-size:12px; color:var(--muted)}
+    .donation{
+      display:grid; gap:10px
+    }
+    .progress{height:12px; background:var(--line); border-radius:999px; overflow:hidden}
+    .bar{height:100%; background:linear-gradient(90deg, var(--success), #34d399); width:0%}
+    .row{display:flex; gap:8px; flex-wrap:wrap}
+    input[type="number"], input[type="text"], input[type="email"]{width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:10px}
+    label{font-size:12px; color:var(--muted)}
+    .small{font-size:12px}
+    .note{background:#f9fafb; border:1px dashed var(--line); border-radius:12px; padding:12px; color:var(--muted)}
+    .callout{background:#ecfeff; border:1px solid #cffafe; padding:12px; border-radius:12px}
+    .footer{color:var(--muted); font-size:12px; padding:36px 0}
+    .game-link{display:flex; gap:12px; align-items:center}
+    .kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, monospace; font-size:12px; padding:2px 6px; border:1px solid var(--line); border-bottom-width:2px; border-radius:6px;}
+    .timeline{display:grid; gap:14px}
+    .t-item{display:grid; gap:6px; padding:12px; border:1px solid var(--line); border-radius:12px; background:#fff}
+    .t-date{font-weight:700; font-size:14px}
+    .warn{color:var(--warn)}
+    .hidden-hint{position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden}
+  </style>
+</head>
+<body>
+  <noscript>
+    <div class="wrap" style="padding:12px"><div class="card">Untuk pengalaman penuh, aktifkan JavaScript.</div></div>
+  </noscript>
+
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Catatan Pinggir</div>
+      <nav class="muted small">Oleh <strong id="author">Dimas Kurniawan</strong></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="tag">Laporan Kasus</span>
+      <h1 class="title">Mencari Ardan Pratama (10): Hard Drive, Sebuah Game, dan Pertanyaan yang Tertinggal</h1>
+      <div class="meta">
+        <div>Ditulis oleh <strong class="muted">Dimas Kurniawan</strong></div>
+        <div>Dipublikasikan: <time datetime="2025-08-27">27 Agustus 2025</time></div>
+        <div>Lokasi: Jawa Barat, Indonesia</div>
+      </div>
+    </section>
+
+    <section class="content">
+      <!-- Artikel utama -->
+      <article class="card" aria-labelledby="judul-artikel">
+        <h2 id="judul-artikel" style="margin-top:0">Ringkasan Kasus</h2>
+        <p>
+          Pada awal Agustus, keluarga melaporkan <strong>Ardan Pratama</strong> (10) tidak pulang ke rumah setelah les sore. Dari penyelidikan awal, pihak berwajib tidak menemukan tanda-tanda perkelahian di sekitar rumah maupun rute yang biasa dilalui Ardan.
+          Satu-satunya barang yang menonjol adalah sebuah <em>hard drive</em> milik Ardan berisi proyek sekolah, rekaman suara pendek, beberapa gambar, dan sebuah permainan komputer sederhana.
+        </p>
+        <figure>
+          <img src="assets/img/rumah.jpg" alt="Foto rumah sederhana dengan pagar biru. Kamera buram, diambil sore hari." style="width:100%; border-radius:12px; border:1px solid var(--line)" />
+          <figcaption>Rumah keluarga Ardan. Foto dikaburkan demi privasi.</figcaption>
+        </figure>
+        <div class="divider"></div>
+        <h3>Game yang Ditemukan</h3>
+        <p>
+          Permainan tersebut memakai mekanisme <em>point &amp; click</em> dengan suasana yang tampaknya seperti keseharian Ardan di lingkungannya. Visualisasinya cukup sederhana, dan pada game ini Ardan juga tampaknya melampirkan beberapa catatan-catatan hariannya, layaknya game yang terintegrasi dengan kehidupannya.
+        </p>
+        <p class="note">
+          Catatan: pihak keluarga dan penulis menyertakan tautan permainan tersebut agar publik dapat membantu mengidentifikasi petunjuk. Permainan tidak mengandung microtransaction atau permintaan data pribadi.
+        </p>
+        <p class="game-link">
+          <button class="btn ghost" id="copyLinkBtn" aria-label="Salin tautan game"><span class="kbd">CTRL</span><span class="kbd">C</span> salin tautan</button>
+          <a class="btn primary" id="playLink" href="#" target="_blank" rel="noopener">Mainkan Game</a>
+        </p>
+        <p class="small muted">Tautan aman, pratinjau di tab baru. Jika tautan tidak berfungsi, salin secara manual.</p>
+        <div class="divider"></div>
+        <h3>Catatan Medis & Ambiguitas</h3>
+        <p>
+          Keluarga menyampaikan bahwa Ardan sempat menjalani pemeriksaan psikiatri dan menerima diagnosis awal <em>skizofrenia masa kanak</em>. Menurut keluarga, ia kerap menyebut “teman bermata empat” dengan rambut panjang dan mulut kecil. Apakah sosok ini sekadar metafora dari kecemasan Ardan, atau petunjuk lain—publik diminta untuk tidak berspekulasi liar dan menghormati privasi keluarga.
+        </p>
+        <div class="callout" role="note" aria-label="Informasi kontak">
+          Jika Anda melihat Ardan atau memiliki informasi relevan, hubungi <strong>Hotline 112</strong> atau kantor polisi terdekat. Informasi sekecil apa pun sangat berarti.
+        </div>
+        <div class="divider"></div>
+        <h3>Linimasa Singkat</h3>
+        <div class="timeline" aria-label="Linimasa kasus">
+          <div class="t-item"><div class="t-date">02 Agustus 2025</div><div>Ardan terakhir terlihat oleh tetangga pada pukul 17.30 WIB di gang menuju rumah.</div></div>
+          <div class="t-item"><div class="t-date">04 Agustus 2025</div><div>Keluarga menyerahkan hard drive yang ditemukan di meja belajar.</div></div>
+          <div class="t-item"><div class="t-date">07 Agustus 2025</div><div>Relawan digital menemukan folder berisi permainan sederhana dengan aset gambar bergaya anak-anak.</div></div>
+          <div class="t-item"><div class="t-date">27 Agustus 2025</div><div>Artikel ini dipublikasikan untuk menghimpun informasi dan dukungan dana bagi keluarga.</div></div>
+        </div>
+      </article>
+
+      <!-- Sisi kanan: Donasi, Info Singkat, Kontak -->
+      <aside class="card" aria-labelledby="donasi-judul">
+        <h2 id="donasi-judul" style="margin-top:0">Bantu Keluarga Ardan</h2>
+        <p class="muted">Dana digunakan untuk kebutuhan logistik pencarian, dukungan psikologis, dan biaya hukum/administratif.</p>
+
+        <div class="donation" id="donationBox">
+          <div class="progress" aria-label="Progres donasi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" role="progressbar"><div class="bar" id="bar"></div></div>
+          <div class="row small muted"><span>Terkumpul: <strong id="raised">Rp 0</strong></span><span> • Target: <strong id="goal">Rp 50.000.000</strong></span></div>
+
+          <div class="row">
+            <div style="flex:1">
+              <label for="amount">Nominal (Rp)</label>
+              <input id="amount" type="number" min="5000" step="1000" placeholder="50000" />
+            </div>
+            <div style="width:140px; align-self:end">
+              <button class="btn primary" id="donateBtn">Donasi</button>
+            </div>
+          </div>
+          <label class="small"><input type="checkbox" id="anon" /> Donasi anonim</label>
+          <p id="donationMsg" class="small"></p>
+        </div>
+
+        <div class="divider"></div>
+        <h3>Informasi Singkat</h3>
+        <ul class="small">
+          <li>Nama: <strong>Ardan Pratama</strong> (10)</li>
+          <li>Tinggi: 135 cm • Rambut: hitam • Ciri: kaus biru dengan gambar dinosaurus</li>
+          <li>Terakhir terlihat: Gang Melati, pukul 17.30 WIB</li>
+        </ul>
+        <div class="note small">Jangan melakukan pencarian sendiri ke area berbahaya. Koordinasikan dengan relawan resmi.</div>
+      </aside>
+    </section>
+
+    <section class="wrap" style="padding:0">
+      <div class="card" style="margin-top:16px">
+        <h2 style="margin-top:0">Komentar & Pembaruan</h2>
+        <div id="updates" class="small">
+          <p><strong>[27/08]</strong> Terima kasih kepada semua relawan yang sudah meninjau game dan mengirimkan analisis.</p>
+        </div>
+        <div class="divider"></div>
+        <form id="commentForm" class="row" autocomplete="off">
+          <input type="text" id="name" placeholder="Nama" required />
+          <input type="text" id="comment" placeholder="Tulis komentar (akan ditinjau)" required />
+          <button class="btn" type="submit">Kirim</button>
+        </form>
+        <div id="commentList" class="small" aria-live="polite" style="margin-top:12px"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <div>© 2025 • Ditulis oleh <strong>Dimas Kurniawan</strong> • <span class="muted">Blogger independen</span></div>
+    <div class="muted">Kontak: dimas@catatanpinggir.example • IG: @catatan.pinggir</div>
+  </footer>
+
+  <!--
+    ——— ARG HINT (disembunyikan dari tampilan) ———
+    Ada pola angka yang muncul di layar “hutan” (level terakhir). Cocokkan dengan timestamp file rekaman suara pada hard drive. 
+    base64: QXJkYW4sIGthbXUgZGVuZ2FuIGRpIHNsZWFyIGJ1aWthbiB0YXJpayB5YW5nIGtlY2lsIGtsaXAtbGlwLg==
+  -->
+  <span class="hidden-hint" aria-hidden="true">empat.mata/lihat</span>
+
+  <script>
+    // —— Konfigurasi awal ——
+    const GAME_URL = "https://example.com/game-ardan"; // Ganti ke tautan game Anda
+    const GOAL = 50000000; // 50 juta
+
+    // —— Elemen ——
+    const bar = document.getElementById('bar');
+    const raisedEl = document.getElementById('raised');
+    const goalEl = document.getElementById('goal');
+    const amountInput = document.getElementById('amount');
+    const donateBtn = document.getElementById('donateBtn');
+    const donationMsg = document.getElementById('donationMsg');
+    const playLink = document.getElementById('playLink');
+    const copyBtn = document.getElementById('copyLinkBtn');
+
+    const commentForm = document.getElementById('commentForm');
+    const commentList = document.getElementById('commentList');
+
+    // —— State (disimpan di localStorage agar tampak persistent) ——
+    const state = JSON.parse(localStorage.getItem('ardan_state') || '{}');
+    if(typeof state.raised !== 'number') state.raised = 0;
+    if(!Array.isArray(state.comments)) state.comments = [];
+
+    // —— Inisialisasi UI ——
+    goalEl.textContent = new Intl.NumberFormat('id-ID', {style:'currency', currency:'IDR', maximumFractionDigits:0}).format(GOAL);
+    playLink.href = GAME_URL;
+
+    function renderProgress(){
+      const pct = Math.min(100, Math.round((state.raised/GOAL)*100));
+      bar.style.width = pct + '%';
+      bar.setAttribute('aria-valuenow', pct);
+      raisedEl.textContent = new Intl.NumberFormat('id-ID', {style:'currency', currency:'IDR', maximumFractionDigits:0}).format(state.raised);
+    }
+
+    function save(){ localStorage.setItem('ardan_state', JSON.stringify(state)); }
+
+    renderProgress();
+
+    donateBtn.addEventListener('click', () => {
+      const amount = Number(amountInput.value || 0);
+      if(!amount || amount < 5000){
+        donationMsg.textContent = 'Masukkan nominal minimal Rp 5.000';
+        donationMsg.className = 'small warn';
+        return;
+      }
+      state.raised += Math.floor(amount);
+      save();
+      renderProgress();
+      donationMsg.textContent = 'Terima kasih! Donasi Anda tercatat (simulasi).';
+      donationMsg.className = 'small';
+      amountInput.value = '';
+    });
+
+    copyBtn.addEventListener('click', async () => {
+      try{
+        await navigator.clipboard.writeText(GAME_URL);
+        copyBtn.textContent = 'Tautan tersalin ✓';
+        setTimeout(()=> copyBtn.textContent = 'CTRL C salin tautan', 1600);
+      }catch(e){
+        alert('Salin manual: ' + GAME_URL);
+      }
+    });
+
+    // —— Komentar sederhana (klien-side, moderasi manual) ——
+    function renderComments(){
+      commentList.innerHTML = '';
+      if(!state.comments.length){
+        commentList.innerHTML = '<p class="muted small">Belum ada komentar.</p>';
+        return;
+      }
+      state.comments.slice(-10).forEach(c => {
+        const p = document.createElement('p');
+        p.innerHTML = `<strong>${c.name}</strong>: ${c.text}`;
+        commentList.appendChild(p);
+      });
+    }
+
+    renderComments();
+
+    commentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim().slice(0,40) || 'Anonim';
+      const text = document.getElementById('comment').value.trim().slice(0,200);
+      if(!text){return}
+      state.comments.push({name, text, at: Date.now()});
+      save();
+      renderComments();
+      commentForm.reset();
+    });
+
+    // —— Keamanan kecil: cegah spoof form di URL ——
+    if(location.hash === '#donate'){
+      amountInput.focus();
+    }
+  </script>
+</body>
+</html>
